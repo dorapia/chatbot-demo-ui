@@ -174,6 +174,7 @@ def chat() -> None:
     state = st.session_state
     st.title(f"{SHOP} 상담 챗봇")
     st.caption("배송, 교환·반품, 환불, 회원 등급·적립금 안내 문서에서만 찾아 답합니다. 문서에 없는 내용은 모른다고 답합니다. 포트폴리오용 가상 쇼핑몰입니다.")
+    st.caption("답하지 못한 질문은 서비스 개선을 위해 저장될 수 있습니다.")
     review_ocr()
     for turn in state.turns:
         with st.chat_message("user"):
